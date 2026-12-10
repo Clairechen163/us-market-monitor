@@ -1,0 +1,93 @@
+US MARKET MONITOR
+Session: 2026-12-09   Data source: yahoo
+Signals describe price/volume alignment. They are not buy/sell recommendations.
+
+IBM    score  70.2  [POSITIVE]  (coverage 100%)
+   close 283.59  1d -0.9%  5d +12.2%  20d +16.0%  5d vs SPY +14.2%
+   RVOL20 1.28  RSI14 71.1  ATR14 +3.4%  vs prior 20d high -1.2%
+   components: trend 25.0/25  volume 3.6/25  breakout 12.1/20  momentum 14.4/15  relative_strength 15.0/15
+
+VST    score  60.7  [POSITIVE]  (coverage 100%)
+   close 137.04  1d +4.6%  5d +2.2%  20d +4.5%  5d vs SPY +4.1%
+   RVOL20 1.14  RSI14 56.1  ATR14 +4.6%  vs prior 20d high +0.1%
+   components: trend 8.0/25  volume 12.2/25  breakout 14.2/20  momentum 12.9/15  relative_strength 13.5/15
+
+SPCX   score  48.5  [WATCH]  (coverage 91%)
+   close 137.98  1d +2.1%  5d -1.4%  20d -3.6%  5d vs SPY +0.6%
+   RVOL20 1.30  RSI14 50.7  ATR14 +5.7%  vs prior 20d high -6.5%
+   components: trend 8.0/25  volume 14.8/25  breakout 4.2/20  momentum 9.5/15  relative_strength 7.7/15
+
+AMZN   score  46.3  [WATCH]  (coverage 100%)
+   close 257.55  1d -0.7%  5d -1.9%  20d -4.9%  5d vs SPY +0.0%
+   RVOL20 0.66  RSI14 50.3  ATR14 +3.4%  vs prior 20d high -6.3%
+   components: trend 25.0/25  volume 0.8/25  breakout 4.4/20  momentum 9.2/15  relative_strength 6.8/15
+
+SKHY   score  44.7  [WEAK]  (coverage 91%)
+   close 133.79  1d +4.7%  5d +1.8%  20d +3.2%  5d vs SPY +3.7%
+   RVOL20 0.91  RSI14 51.0  ATR14 +7.4%  vs prior 20d high -8.2%
+   components: trend 8.0/25  volume 8.1/25  breakout 2.1/20  momentum 9.8/15  relative_strength 12.7/15
+
+DELL   score  31.0  [WEAK]  (coverage 100%)
+   close 354.01  1d +3.5%  5d -0.9%  20d +5.9%  5d vs SPY +1.0%
+   RVOL20 0.55  RSI14 48.7  ATR14 +8.8%  vs prior 20d high -8.6%
+   components: trend 8.0/25  volume 1.0/25  breakout 1.6/20  momentum 8.1/15  relative_strength 12.3/15
+
+ETN    score  19.8  [WEAK]  (coverage 100%)
+   close 336.56  1d +2.3%  5d -4.4%  20d -5.0%  5d vs SPY -2.5%
+   RVOL20 0.85  RSI14 45.9  ATR14 +4.7%  vs prior 20d high -8.7%
+   components: trend 0.0/25  volume 7.1/25  breakout 1.6/20  momentum 5.9/15  relative_strength 5.3/15
+
+MRVL   score  18.7  [WEAK]  (coverage 100%)
+   close 153.88  1d +4.8%  5d -0.0%  20d -0.3%  5d vs SPY +1.9%
+   RVOL20 0.61  RSI14 46.6  ATR14 +8.7%  vs prior 20d high -11.8%
+   components: trend 0.0/25  volume 2.2/25  breakout 0.0/20  momentum 6.5/15  relative_strength 10.0/15
+
+BE     score  18.3  [WEAK]  (coverage 100%)
+   close 193.59  1d +2.6%  5d -14.3%  20d +4.4%  5d vs SPY -12.4%
+   RVOL20 0.61  RSI14 48.9  ATR14 +10.5%  vs prior 20d high -17.3%
+   components: trend 0.0/25  volume 2.1/25  breakout 0.0/20  momentum 8.2/15  relative_strength 8.0/15
+
+GOOG   score  16.5  [WEAK]  (coverage 100%)
+   close 278.59  1d -0.5%  5d -3.4%  20d -2.1%  5d vs SPY -1.4%
+   RVOL20 0.84  RSI14 43.3  ATR14 +3.6%  vs prior 20d high -7.6%
+   components: trend 0.0/25  volume 1.7/25  breakout 2.9/20  momentum 4.6/15  relative_strength 7.2/15
+
+TSLA   score  16.3  [WEAK]  (coverage 100%)
+   close 349.02  1d -4.3%  5d -17.8%  20d -8.1%  5d vs SPY -15.9%
+   RVOL20 1.13  RSI14 38.3  ATR14 +5.7%  vs prior 20d high -18.9%
+   components: trend 8.0/25  volume 3.0/25  breakout 0.0/20  momentum 2.9/15  relative_strength 2.4/15
+
+GEV    score  13.4  [WEAK]  (coverage 100%)
+   close 741.49  1d +0.3%  5d -9.5%  20d -7.0%  5d vs SPY -7.6%
+   RVOL20 0.80  RSI14 43.0  ATR14 +6.5%  vs prior 20d high -14.8%
+   components: trend 0.0/25  volume 6.0/25  breakout 0.0/20  momentum 4.6/15  relative_strength 2.9/15
+
+CEG    score  12.7  [WEAK]  (coverage 100%)
+   close 242.32  1d +0.9%  5d -7.2%  20d -9.4%  5d vs SPY -5.3%
+   RVOL20 0.80  RSI14 43.9  ATR14 +4.9%  vs prior 20d high -14.8%
+   components: trend 0.0/25  volume 6.0/25  breakout 0.0/20  momentum 4.9/15  relative_strength 1.8/15
+
+TSM    score  12.1  [WEAK]  (coverage 100%)
+   close 341.43  1d +1.1%  5d -7.9%  20d -13.9%  5d vs SPY -6.0%
+   RVOL20 0.92  RSI14 40.8  ATR14 +5.5%  vs prior 20d high -18.1%
+   components: trend 0.0/25  volume 8.4/25  breakout 0.0/20  momentum 3.8/15  relative_strength 0.0/15
+
+FSLR   score  11.7  [WEAK]  (coverage 100%)
+   close 146.32  1d +0.9%  5d -3.6%  20d -19.2%  5d vs SPY -1.7%
+   RVOL20 0.85  RSI14 37.9  ATR14 +5.7%  vs prior 20d high -22.6%
+   components: trend 0.0/25  volume 7.0/25  breakout 0.0/20  momentum 2.8/15  relative_strength 2.0/15
+
+AMD    score   8.7  [WEAK]  (coverage 100%)
+   close 437.85  1d +4.5%  5d -4.3%  20d -15.0%  5d vs SPY -2.4%
+   RVOL20 0.60  RSI14 44.8  ATR14 +8.7%  vs prior 20d high -26.3%
+   components: trend 0.0/25  volume 2.0/25  breakout 0.0/20  momentum 5.2/15  relative_strength 1.5/15
+
+ALAB   score   8.2  [WEAK]  (coverage 100%)
+   close 192.18  1d +6.1%  5d -7.4%  20d -11.1%  5d vs SPY -5.5%
+   RVOL20 0.63  RSI14 42.9  ATR14 +11.6%  vs prior 20d high -19.9%
+   components: trend 0.0/25  volume 2.7/25  breakout 0.0/20  momentum 4.5/15  relative_strength 1.0/15
+
+NVDA   score   5.6  [WEAK]  (coverage 100%)
+   close 132.82  1d +2.3%  5d -12.5%  20d -21.2%  5d vs SPY -10.5%
+   RVOL20 0.71  RSI14 33.8  ATR14 +8.0%  vs prior 20d high -25.1%
+   components: trend 0.0/25  volume 4.3/25  breakout 0.0/20  momentum 1.3/15  relative_strength 0.0/15
