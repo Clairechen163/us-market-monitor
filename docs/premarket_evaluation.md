@@ -7,13 +7,13 @@ close, relative to SPY over the same hours?**
 
 ## Summary
 
-*Last evaluated 2026-12-19 on 11,792 ticker-days (2023-12-20 to 2026-12-18), pre-market bars through 08:30 ET, data: alpaca-sip.*
+*Last evaluated 2026-12-26 on 11,817 ticker-days (2023-12-27 to 2026-12-24), pre-market bars through 08:30 ET, data: alpaca-sip.*
 
 | Metric | Estimate | 95% CI |
 |---|---:|---:|
-| Rank IC: pre-market score vs open-to-close return over SPY | -0.027 | [-0.055, +0.002] |
-| Mean return gap: POSITIVE-or-better minus WEAK | +0.01% | [-0.18%, +0.20%] |
-| Rank IC: gap vs SPY alone (negative = gaps fade) | -0.012 | |
+| Rank IC: pre-market score vs open-to-close return over SPY | -0.029 | [-0.058, +0.000] |
+| Mean return gap: POSITIVE-or-better minus WEAK | -0.00% | [-0.21%, +0.21%] |
+| Rank IC: gap vs SPY alone (negative = gaps fade) | -0.014 | |
 
 The 95% interval includes zero, so the data do not show that the pre-market score predicts the regular session. It describes the pre-market well; it is not a forecast.
 
@@ -21,7 +21,7 @@ The 95% interval includes zero, so the data do not show that the pre-market scor
 ## Setup
 
 - **Universe:** ALAB, AMD, AMZN, BE, CEG, DELL, ETN, FSLR, GEV, GOOG, IBM, MRVL, NVDA, SKHY, SPCX, TSLA, TSM, VST; benchmark SPY.
-- **Sample:** 752 trading days, 11,792 ticker-days with a full pre-market score.
+- **Sample:** 752 trading days, 11,817 ticker-days with a full pre-market score.
   0 ticker-days with a gap larger than 40% were dropped as
   likely data errors or corporate actions.
 - **Data:** Alpaca SIP feed (trades from every U.S. exchange), 30-minute bars over about 3 years, split-adjusted. Includes pre-market volume.
@@ -38,21 +38,21 @@ The 95% interval includes zero, so the data do not show that the pre-market scor
 
 | label | n | mean | ci_lo | ci_hi | median | hit_rate |
 |---|---:|---:|---:|---:|---:|---:|
-| STRONG PRICE/VOLUME | 398 | +0.10% | -0.20% | +0.39% | -0.11% | 47.5% |
-| POSITIVE | 729 | +0.04% | -0.13% | +0.22% | +0.02% | 50.3% |
-| WATCH | 1,889 | -0.11% | -0.26% | +0.02% | -0.07% | 48.4% |
-| WEAK | 8,776 | +0.05% | -0.04% | +0.13% | -0.02% | 49.7% |
+| STRONG PRICE/VOLUME | 399 | +0.10% | -0.22% | +0.39% | -0.10% | 47.6% |
+| POSITIVE | 728 | +0.03% | -0.16% | +0.20% | -0.01% | 49.6% |
+| WATCH | 1,883 | -0.11% | -0.27% | +0.02% | -0.09% | 48.2% |
+| WEAK | 8,807 | +0.05% | -0.04% | +0.14% | -0.01% | 49.7% |
 
 ## Baselines
 
 | signal | ic |
 |---|---:|
-| Pre-market score (this model) | -0.027 |
-| Gap vs SPY only | -0.012 |
-| Gap / ATR only | -0.011 |
+| Pre-market score (this model) | -0.029 |
+| Gap vs SPY only | -0.014 |
+| Gap / ATR only | -0.013 |
 | Pre-market RVOL only | +0.004 |
 | Prior close end-of-day score only | -0.025 |
-| Shuffled score (null) | +0.006 |
+| Shuffled score (null) | +0.017 |
 
 The gap rows answer a classic market-microstructure question directly: a negative IC means
 pre-market moves have tended to reverse after the open (gap fade); a positive IC means they
@@ -62,10 +62,10 @@ have tended to extend (gap continuation).
 
 | removed | ic | change |
 |---|---:|---:|
-| gap | -0.025 | +0.002 |
-| volume | -0.023 | +0.004 |
-| level | -0.029 | -0.002 |
-| context | -0.019 | +0.008 |
+| gap | -0.027 | +0.002 |
+| volume | -0.025 | +0.005 |
+| level | -0.032 | -0.002 |
+| context | -0.022 | +0.008 |
 
 A negative *change* means removing the component lowers the IC, i.e. it was contributing.
 
@@ -73,24 +73,24 @@ A negative *change* means removing the component lowers the IC, i.e. it was cont
 
 | ticker | n | ic | mean_gap_abs |
 |---|---:|---:|---:|
-| ALAB | 671 | -0.006 | 2.12% |
-| AMD | 752 | +0.019 | 1.60% |
-| AMZN | 752 | -0.035 | 0.82% |
-| BE | 751 | -0.005 | 2.14% |
-| CEG | 698 | -0.007 | 1.11% |
-| DELL | 749 | -0.067 | 1.47% |
-| ETN | 579 | -0.065 | 1.11% |
-| FSLR | 742 | -0.023 | 1.11% |
-| GEV | 659 | -0.077 | 1.28% |
-| GOOG | 752 | -0.017 | 0.81% |
-| IBM | 738 | -0.000 | 0.67% |
-| MRVL | 752 | -0.049 | 1.89% |
-| NVDA | 752 | -0.053 | 1.24% |
-| SKHY | 100 | +0.043 | 3.15% |
-| SPCX | 118 | -0.050 | 1.49% |
-| TSLA | 752 | -0.030 | 1.30% |
-| TSM | 752 | -0.101 | 1.30% |
-| VST | 723 | -0.028 | 1.32% |
+| ALAB | 675 | -0.008 | 2.13% |
+| AMD | 752 | +0.017 | 1.61% |
+| AMZN | 752 | -0.038 | 0.82% |
+| BE | 751 | -0.011 | 2.14% |
+| CEG | 701 | -0.005 | 1.11% |
+| DELL | 749 | -0.074 | 1.48% |
+| ETN | 581 | -0.068 | 1.11% |
+| FSLR | 742 | -0.019 | 1.11% |
+| GEV | 663 | -0.079 | 1.28% |
+| GOOG | 752 | -0.025 | 0.82% |
+| IBM | 739 | -0.002 | 0.67% |
+| MRVL | 752 | -0.050 | 1.90% |
+| NVDA | 752 | -0.057 | 1.25% |
+| SKHY | 104 | +0.025 | 3.12% |
+| SPCX | 122 | -0.067 | 1.47% |
+| TSLA | 752 | -0.033 | 1.30% |
+| TSM | 752 | -0.108 | 1.31% |
+| VST | 726 | -0.027 | 1.33% |
 
 ## Limitations
 

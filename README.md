@@ -24,10 +24,10 @@
 ## Key findings
 
 <!-- FINDINGS-EOD:START -->
-- **End-of-day signal: no evidence of predictive power.** The rank IC between the score and the next 5 days' return over SPY is -0.009 (95% CI -0.043 to +0.030) across 18,710 stock-days; a randomly shuffled score gets -0.010.
+- **End-of-day signal: no evidence of predictive power.** The rank IC between the score and the next 5 days' return over SPY is -0.013 (95% CI -0.047 to +0.027) across 18,730 stock-days; a randomly shuffled score gets -0.001.
 <!-- FINDINGS-EOD:END -->
 <!-- FINDINGS-PM:START -->
-- **Pre-market signal: no evidence of predictive power.** The rank IC between the 08:30 ET pre-market score and the same day's open-to-close return over SPY is -0.027 (95% CI -0.055 to +0.002) across 11,792 stock-days; a randomly shuffled score gets +0.006. On their own, the pre-market gap has an IC of -0.012 (negative would mean gaps fade) and pre-market volume +0.004.
+- **Pre-market signal: no evidence of predictive power.** The rank IC between the 08:30 ET pre-market score and the same day's open-to-close return over SPY is -0.029 (95% CI -0.058 to +0.000) across 11,817 stock-days; a randomly shuffled score gets +0.017. On their own, the pre-market gap has an IC of -0.014 (negative would mean gaps fade) and pre-market volume +0.004.
 <!-- FINDINGS-PM:END -->
 - **How it was tested:** a common trading belief, that moves confirmed by volume keep going, is
   turned into a transparent score and tested on end-of-day and pre-market data with
@@ -68,14 +68,14 @@ The project has two halves, each run on end-of-day and on pre-market data:
 ### End-of-day score → next 5 days
 
 <!-- EVAL:START -->
-*Last evaluated 2026-12-19 on 18,710 ticker-days (2022-01-19 to 2026-12-11), 5-day horizon, data: yahoo.*
+*Last evaluated 2026-12-26 on 18,730 ticker-days (2022-01-25 to 2026-12-17), 5-day horizon, data: yahoo.*
 
 | Metric | Estimate | 95% CI |
 |---|---:|---:|
-| Rank IC: score vs forward return over SPY | -0.009 | [-0.043, +0.030] |
-| Rank IC, non-overlapping windows only | -0.007 | |
-| Mean return gap: POSITIVE-or-better minus WEAK | +0.33% | [-0.24%, +0.94%] |
-| Out-of-sample AUC: hand weights vs learned weights | 0.493 vs 0.500 | |
+| Rank IC: score vs forward return over SPY | -0.013 | [-0.047, +0.027] |
+| Rank IC, non-overlapping windows only | -0.002 | |
+| Mean return gap: POSITIVE-or-better minus WEAK | +0.27% | [-0.25%, +0.94%] |
+| Out-of-sample AUC: hand weights vs learned weights | 0.492 vs 0.500 | |
 
 The 95% interval for the IC includes zero, so the data do not support a claim that the score predicts forward relative returns. That is a legitimate finding: the score is useful as a description of today's move, not as a forecast.
 
@@ -85,13 +85,13 @@ Full write-up: [docs/evaluation.md](docs/evaluation.md)
 ### Pre-market score → same-day open-to-close
 
 <!-- PREMARKET-EVAL:START -->
-*Last evaluated 2026-12-19 on 11,792 ticker-days (2023-12-20 to 2026-12-18), pre-market bars through 08:30 ET, data: alpaca-sip.*
+*Last evaluated 2026-12-26 on 11,817 ticker-days (2023-12-27 to 2026-12-24), pre-market bars through 08:30 ET, data: alpaca-sip.*
 
 | Metric | Estimate | 95% CI |
 |---|---:|---:|
-| Rank IC: pre-market score vs open-to-close return over SPY | -0.027 | [-0.055, +0.002] |
-| Mean return gap: POSITIVE-or-better minus WEAK | +0.01% | [-0.18%, +0.20%] |
-| Rank IC: gap vs SPY alone (negative = gaps fade) | -0.012 | |
+| Rank IC: pre-market score vs open-to-close return over SPY | -0.029 | [-0.058, +0.000] |
+| Mean return gap: POSITIVE-or-better minus WEAK | -0.00% | [-0.21%, +0.21%] |
+| Rank IC: gap vs SPY alone (negative = gaps fade) | -0.014 | |
 
 The 95% interval includes zero, so the data do not show that the pre-market score predicts the regular session. It describes the pre-market well; it is not a forecast.
 
